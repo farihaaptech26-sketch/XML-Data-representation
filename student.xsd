@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    <xs:element name="students">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="student" maxOccurs="unbounded">
+                    <xs:complexType>
+
+                        <xs:sequence>
+                            <xs:element name="personalInfo">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="name" type="xs:string"></xs:element>
+                                        <xs:element name="age" type="xs:string"></xs:element>
+                                        <xs:element name="gender">
+                                            <xs:simpleType>
+
+                                                <xs:restriction base="xs:string">
+                                                    <xs:enumeration value="Male"></xs:enumeration>
+                                                    <xs:enumeration value="Female"></xs:enumeration>
+                                                    <xs:enumeration value="Other"></xs:enumeration>
+
+                                                </xs:restriction>
+
+                                            </xs:simpleType>
+                                        </xs:element>
+                                        <xs:element name="city" type="xs:string"></xs:element>
+                                    </xs:sequence>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="contact">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <xs:element name="email"></xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="course" type="xs:string"></xs:element>
+                            <xs:element name="skills">
+                                <xs:complexType>
+                                    <xs:all>
+                                        <xs:element name="skill" type="xs:string"></xs:element>
+                                        <xs:element name="skill" type="xs:string"></xs:element>
+                                        <xs:element name="skill" type="xs:string"></xs:element>
+                                    </xs:all>
+                                </xs:complexType>
+                            </xs:element>
+                            <xs:element name="marks" type="xs:decimal"></xs:element>
+                            <xs:element name="enrollmentDate" type="xs:date"></xs:element>
+                            <xs:element name="status" type="xs:string"></xs:element>
+                        </xs:sequence>
+                        <xs:attribute name="id" type="xs:string" use="required" />
+                    </xs:complexType>
+
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+
+    </xs:element>
+</xs:schema>

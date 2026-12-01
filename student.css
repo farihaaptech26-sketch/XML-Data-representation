@@ -1,0 +1,55 @@
+body {
+    background: #101426;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #00E5FF;
+    text-shadow: 0 0 10px #00E5FF;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 15px rgb(0, 191, 255);
+    background: #1B2340;
+}
+
+table th {
+    background: linear-gradient(
+        135deg,
+        rgb(128, 0, 255),
+        rgb(0, 191, 255),
+        rgb(255, 20, 147)
+    );
+    color: white;
+    padding: 14px;
+    text-shadow: 0 0 8px white;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #414B70;
+}
+
+tr:nth-child(even) {
+    background: #252E4D;
+}
+
+tr:hover {
+    background: #343F65;
+    transition: 0.3s;
+}
+
+/* java script css  */
+
+.student-row {
+    padding: 15px;
+    border-bottom: 1px solid gray;
+    white-space: nowrap;
+}
